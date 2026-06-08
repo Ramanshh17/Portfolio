@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecting...</title>
+  <script>
+    // Redirect any 404 to index.html for client-side routing
+    const path = window.location.pathname.replace(/\/$/, '');
+    if (path && !path.includes('.') && path !== '/Portfolio') {
+      window.location = '/Portfolio/';
+    } else if (!path || path === '/Portfolio' || path === '/Portfolio/') {
+      window.location = '/Portfolio/index.html';
+    }
+  </script>
+</head>
+<body>
+  Redirecting...
+</body>
+</html>
