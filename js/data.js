@@ -261,14 +261,8 @@ const PORTFOLIO = {
         {
           name: "One Million Prompter",
           issuer: "Dubai Centre for Artificial Intelligence",
-          date: "Jul 2025",
+          date: "2025",
           image: "assets/certs/cert-dubai.png",
-        },
-        {
-          name: "Artificial Intelligence Fundamentals",
-          issuer: "IBM",
-          date: "Apr 2025",
-          image: "assets/certs/cert-ibm.png",
         },
       ],
     },
